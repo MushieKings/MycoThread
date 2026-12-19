@@ -1,0 +1,8 @@
+[MycoThread Control Panel]
+Description=MycoThread Control Panel
+above=true
+aboverule=2
+title=^MycoThread Control Panel( .*)?$
+titlematch=3
+wmclass=(?i).*(brave|chrome|chromium|firefox).*
+wmclassmatch=3

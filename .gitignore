@@ -1,0 +1,24 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.log
+*.zip
+mycothread.md
+bridge.json
+bridge.py
+writer.py
+bridge-worker.js
+state.json
+state.lock
+log-backups/
+extension/
+firefox/
+
+# Local desktop and installation data
+kwinrulesrc
+kwinrulesrc.before-myco
+kwinrulesrc.last
+mycothread.service
+local.mycothread.writer.json
+.env
+.env.local

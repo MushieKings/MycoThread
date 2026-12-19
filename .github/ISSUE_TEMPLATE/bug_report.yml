@@ -1,0 +1,50 @@
+name: Bug report
+description: Report a reproducible MycoThread problem using fictional messages.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This report may be public.** Use a disposable project and fictional text.
+        Leave out chats, screenshots, URLs, paths, configuration files, generated extension files and pairing keys.
+        For a security concern, follow the reporting guidance in SECURITY.md and avoid posting sensitive details here.
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Include MycoThread version, Linux distribution, browser and version, and installation type. For desktop issues, include your desktop environment.
+      placeholder: "1.0.0, EndeavourOS, Brave 1.x Flatpak, KDE Plasma"
+    validations:
+      required: true
+  - type: dropdown
+    id: provider
+    attributes:
+      label: Chat site
+      options:
+        - ChatGPT
+        - Gemini
+        - Claude
+        - Multiple sites
+        - Unrelated to a chat site
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Recording mode
+      options:
+        - Manual (ON)
+        - Prompt only (PR)
+        - Response only (RE)
+        - Prompt + response (ALL)
+        - Recording off or unknown
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to reproduce
+      description: List the steps, what you expected and what happened. Use sample data.
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Optional diagnostics
+      description: For capture issues, review Recording settings → Check this chat. Include only relevant counts, status or timing lines. Leave out personal details.
+      render: text
